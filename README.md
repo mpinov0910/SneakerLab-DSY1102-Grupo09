@@ -2,9 +2,9 @@
 Aplicación de escritorio desarrollada en Java 17, JavaFX 21 y MySQL bajo arquitectura MVC y patrón DAO/Repository.
 
 ## Integrantes · Grupo 09
-- Bastián [Apellido]
-- Vicente [Apellido]
-- Martín [Apellido]
+- Bastián Muñoz
+- Vicente Anento
+- Martín Pino
 
 ## Variantes Asignadas
 - **Regla de Negocio R4:** Descuento automático del 10% por 3 o más pares asociados al mismo cliente.
